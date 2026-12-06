@@ -1,0 +1,9 @@
+{
+  "appId": "com.auroradrift.expedition",
+  "appName": "Aurora Drift",
+  "webDir": "out",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#04101f"
+  }
+}

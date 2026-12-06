@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist-builds
+*.tsbuildinfo
+.DS_Store
+src-tauri/target
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/keystore.properties
+*.keystore
+*.jks
+.env*
