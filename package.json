@@ -12,7 +12,9 @@
     "android:sync": "npm run build && cap sync android",
     "android:debug": "npm run android:sync && cd android && gradlew.bat assembleDebug",
     "android:release": "npm run android:sync && cd android && gradlew.bat assembleRelease bundleRelease",
-    "desktop:build": "tauri build"
+    "desktop:build": "tauri build",
+    "verify": "npm run typecheck && npm test && npm run build",
+    "verify:fast": "npm run typecheck && npm test"
   },
   "dependencies": {
     "@capacitor/android": "^8.4.3",
